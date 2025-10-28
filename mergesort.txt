@@ -1,5 +1,6 @@
 #include<stdio.h> 
-void mergesort(int a[10], int low, int high) 
+void combine(int a[10], int low, int mid, int high); // prototype
+void mergesort(int a[10], int low, int high)
 { 
 int mid;
  if(low<high) 
@@ -58,4 +59,5 @@ for(i=0;i<n;i++)
  printf("\nSorted array is \n");
 for(i=0;i<n;i++)
  printf("%d ",a[i]);
+
 }
